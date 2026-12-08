@@ -1,0 +1,259 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controlla consumi, andamento mensile e interventi di efficientamento degli edifici pubblici.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "andamento-mensile",
+      "title": "Andamento mensile",
+      "description": "Consumi mensili aggregati per edificio, con indicatori per il monitoraggio energetico.",
+      "metrics": [
+        {
+          "label": "Consumo del mese",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione sul mese precedente",
+          "value": "−6,8%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Edifici in riduzione",
+          "value": "6"
+        },
+        {
+          "label": "Obiettivo mensile",
+          "value": "20.000 kWh"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "01/2025",
+          "2.340 kWh",
+          "In calo"
+        ],
+        [
+          "Scuola Vela",
+          "01/2025",
+          "3.180 kWh",
+          "Stabile"
+        ],
+        [
+          "Biblioteca Nubi",
+          "01/2025",
+          "1.260 kWh",
+          "In calo"
+        ],
+        [
+          "Centro Riva",
+          "01/2025",
+          "2.710 kWh",
+          "In calo"
+        ],
+        [
+          "Palestra Brina",
+          "01/2025",
+          "2.080 kWh",
+          "In aumento"
+        ],
+        [
+          "Archivio Smeraldo",
+          "01/2025",
+          "1.740 kWh",
+          "In calo"
+        ],
+        [
+          "Sede Quercia",
+          "01/2025",
+          "2.450 kWh",
+          "In calo"
+        ],
+        [
+          "Teatro Foschia",
+          "01/2025",
+          "2.660 kWh",
+          "Stabile"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Mese",
+        "Consumo",
+        "Esito"
+      ]
+    },
+    {
+      "id": "edifici-monitorati",
+      "title": "Edifici monitorati",
+      "description": "Consulta i consumi recenti e la categoria energetica degli immobili seguiti.",
+      "metrics": [
+        {
+          "label": "Edifici attivi",
+          "value": "8"
+        },
+        {
+          "label": "Consumo medio mensile",
+          "value": "2.303 kWh"
+        },
+        {
+          "label": "Categorie rilevate",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Consumo medio",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "2.340 kWh",
+          "Monitorato"
+        ],
+        [
+          "Scuola Vela",
+          "Istruzione",
+          "3.180 kWh",
+          "Monitorato"
+        ],
+        [
+          "Biblioteca Nubi",
+          "Cultura",
+          "1.260 kWh",
+          "Monitorato"
+        ],
+        [
+          "Centro Riva",
+          "Servizi",
+          "2.710 kWh",
+          "Monitorato"
+        ],
+        [
+          "Palestra Brina",
+          "Sport",
+          "2.080 kWh",
+          "Da verificare"
+        ],
+        [
+          "Archivio Smeraldo",
+          "Uffici",
+          "1.740 kWh",
+          "Monitorato"
+        ],
+        [
+          "Sede Quercia",
+          "Uffici",
+          "2.450 kWh",
+          "Monitorato"
+        ],
+        [
+          "Teatro Foschia",
+          "Cultura",
+          "2.660 kWh",
+          "Monitorato"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Consumo medio",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-energetici",
+      "title": "Interventi energetici",
+      "description": "Segui gli interventi di efficientamento e il loro stato di avanzamento.",
+      "metrics": [
+        {
+          "label": "Interventi aperti",
+          "value": "5"
+        },
+        {
+          "label": "Completati",
+          "value": "3"
+        },
+        {
+          "label": "Risparmio stimato",
+          "value": "1.860 kWh/mese"
+        }
+      ],
+      "columns": [
+        "Intervento",
+        "Edificio",
+        "Stato",
+        "Risparmio stimato"
+      ],
+      "rows": [
+        [
+          "Regolazione impianto",
+          "Palazzo Lumo",
+          "Completato",
+          "210 kWh/mese"
+        ],
+        [
+          "Sostituzione lampade",
+          "Scuola Vela",
+          "In corso",
+          "480 kWh/mese"
+        ],
+        [
+          "Sensori di presenza",
+          "Biblioteca Nubi",
+          "Pianificato",
+          "120 kWh/mese"
+        ],
+        [
+          "Taratura climatizzazione",
+          "Centro Riva",
+          "In corso",
+          "350 kWh/mese"
+        ],
+        [
+          "Isolamento copertura",
+          "Palestra Brina",
+          "Pianificato",
+          "390 kWh/mese"
+        ],
+        [
+          "Controllo caldaia",
+          "Archivio Smeraldo",
+          "Completato",
+          "140 kWh/mese"
+        ],
+        [
+          "Timer illuminazione",
+          "Sede Quercia",
+          "In corso",
+          "90 kWh/mese"
+        ],
+        [
+          "Regolazione fasce orarie",
+          "Teatro Foschia",
+          "Completato",
+          "80 kWh/mese"
+        ]
+      ],
+      "form": [
+        "Intervento",
+        "Edificio",
+        "Stato",
+        "Risparmio stimato"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
